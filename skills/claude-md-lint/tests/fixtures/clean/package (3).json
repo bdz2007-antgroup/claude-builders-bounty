@@ -1,0 +1,10 @@
+{
+  "name": "demo-service",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "pytest -q",
+    "lint": "ruff check .",
+    "dev": "uvicorn app:main --reload",
+    "build": "python -m build"
+  }
+}
