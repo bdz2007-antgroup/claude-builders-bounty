@@ -1,0 +1,32 @@
+## Task
+
+Build a small **CLAUDE.md linter** (`claude-md-lint`) for Claude Code projects: it checks a repo's `CLAUDE.md` for stale commands and missing essentials, and prints a structured report.
+
+## Why
+
+`CLAUDE.md` files drift. Commands mention scripts that no longer exist, required run/test instructions go missing, and the file grows into duplicated noise. A quick lint keeps Claude Code following instructions that are still true.
+
+## Deliverables (PR to this repo, under `skills/claude-md-lint/`)
+
+- `SKILL.md` — one-page usage
+- `claude_md_lint.py` — Python 3, stdlib only (or Node 18+), runs as: `python3 claude_md_lint.py <repo-path>`
+- `README.md` with examples
+- tests (`pytest` or `python -m unittest`, 4+ cases with fixtures)
+
+## Checks (minimum)
+
+1. **Stale commands** — any `npm run <x>` / `make <x>` / `./scripts/...` referenced in CLAUDE.md that is not defined in `package.json` / `Makefile` / on disk.
+2. **Missing basics** — no test command, no build/run command, or no project-layout section.
+3. **Bloat** — more than 200 lines, or duplicated headings.
+
+## Acceptance criteria
+
+- [ ] `python3 claude_md_lint.py <repo-path>` works against any repo root
+- [ ] `--json` flag prints machine-readable results (schema documented in README)
+- [ ] Exit code 1 when error-level findings exist, 0 otherwise
+- [ ] All checks covered by tests
+- [ ] PR description includes a 5-line sample output
+
+## Reward
+
+$20 via Opire. Comment `/try` to claim, open a PR to this repo — payment on merge.

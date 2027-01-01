@@ -50,4 +50,4 @@ You're in the right place.
 
 ---
 
-*Started by the Claude builder community · March 2026 · MIT License*
+*Started by the Claude builder community \u2022 March 2026 \u2022 MIT License*
