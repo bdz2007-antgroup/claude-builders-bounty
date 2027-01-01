@@ -1,7 +1,0 @@
-.PHONY: check build
-
-check:
-	python -m pytest -q
-
-build:
-	python -m build
